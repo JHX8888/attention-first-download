@@ -1,2 +1,2 @@
-03631248d3d9945f8d5b37de21bd24ab7179e9d32bee60d9bb5b110fe0c048bb  Attention-First-Setup-0.7.17.exe
-42165d9f98e636beda6c1833f6e2152bb63520a98274db5c0981fb5cbdaa0dd7  Attention-First-0.7.17-arm64.dmg
+7d2cc96c98af02cf8c5824edb470ed1ed9309df5c9fff23145044f70d7873785  Attention-First-Setup-0.7.18.exe
+bb5da1e5fa7402220b6231a743edaa9ce5d18bcfcae0b924ae781852edf4f7c3  Attention-First-0.7.18-arm64.dmg
